@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kizuna Engine - Character Sheet MVP 0.1</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+
+            <div class="photo-section">
+
+                <img id="characterImage"
+                    src="https://placehold.co/180x240?text=FOTO"
+                    alt="Foto do Personagem">
+
+                <input type="file" id="imageUpload" accept="image/*">
+
+            </div>
+
+            <div class="character-info">
+
+                <h1>KIZUNA ENGINE</h1>
+
+                <h2>Character Sheet MVP 0.1</h2>
+
+                <div class="grid">
+
+                    <label>
+                        Nome
+                        <input id="nome" type="text">
+                    </label>
+
+                    <label>
+                        Idade
+                        <input id="idade" type="number">
+                    </label>
+
+                    <label>
+                        Clã
+                        <input id="cla" type="text">
+                    </label>
+
+                    <label>
+                        Rank
+                        <input id="rank" type="text">
+                    </label>
+
+                    <label>
+                        Jogador
+                        <input id="jogador" type="text">
+                    </label>
+
+                </div>
+
+            </div>
+
+        </header>
+
+        <section class="status">
+
+            <div class="status-card">
+
+                <label>HP</label>
+
+                <div class="bar">
+
+                    <div class="fill hp" id="hpFill"></div>
+
+                </div>
+
+                <div class="numbers">
+
+                    <input id="hpAtual" type="number" value="100">
+
+                    <span>/</span>
+
+                    <input id="hpMax" type="number" value="100">
+
+                </div>
+
+            </div>
+
+            <div class="status-card">
+
+                <label>Energia Amaldiçoada</label>
+
+                <div class="bar">
+
+                    <div class="fill ea" id="eaFill"></div>
+
+                </div>
+
+                <div class="numbers">
+
+                    <input id="eaAtual" type="number" value="100">
+
+                    <span>/</span>
+
+                    <input id="eaMax" type="number" value="100">
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="secondary-status">
+
+            <label>
+                CA
+                <input id="ca" type="number">
+            </label>
+
+            <label>
+                RD
+                <input id="rd" type="number">
+            </label>
+
+            <label>
+                Deslocamento
+                <input id="deslocamento" type="number">
+            </label>
+
+        </section>
+
+        <section class="attributes">
+
+            <h2>Atributos</h2>
+
+            <div class="grid3">
+
+                <label>
+
+                    Físico
+
+                    <input id="fisico" type="number" min="0" max="10">
+
+                </label>
+
+                <label>
+
+                    Saberes
+
+                    <input id="saberes" type="number" min="0" max="10">
+
+                </label>
+
+                <label>
+
+                    Maldito
+
+                    <input id="maldito" type="number" min="0" max="10">
+
+                </label>
+
+            </div>
+
+        </section>
+
+        <section>
+
+            <h2>Perícias</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Perícia</th>
+
+                        <th>Valor</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr><td>Acrobacia</td><td><input id="acro" type="number"></td></tr>
+                    <tr><td>Atletismo</td><td><input id="atle" type="number"></td></tr>
+                    <tr><td>Furtividade</td><td><input id="furt" type="number"></td></tr>
+                    <tr><td>Investigação</td><td><input id="inves" type="number"></td></tr>
+                    <tr><td>Intuição</td><td><input id="intu" type="number"></td></tr>
+                    <tr><td>Intimidação</td><td><input id="inti" type="number"></td></tr>
+                    <tr><td>Medicina</td><td><input id="medi" type="number"></td></tr>
+                    <tr><td>Percepção</td><td><input id="perc" type="number"></td></tr>
+                    <tr><td>Persuasão</td><td><input id="pers" type="number"></td></tr>
+                    <tr><td>Pontaria</td><td><input id="pont" type="number"></td></tr>
+                    <tr><td>Reflexos</td><td><input id="refl" type="number"></td></tr>
+                    <tr><td>Sobrevivência</td><td><input id="sobre" type="number"></td></tr>
+                    <tr><td>Vontade</td><td><input id="vont" type="number"></td></tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+        <section>
+
+            <h2>Passivas</h2>
+
+            <textarea id="passivas"></textarea>
+
+        </section>
+
+        <section>
+
+            <h2>Técnicas</h2>
+
+            <textarea id="tecnicas"></textarea>
+
+        </section>
+
+        <section>
+
+            <h2>Inventário</h2>
+
+            <textarea id="inventario"></textarea>
+
+        </section>
+
+        <section>
+
+            <h2>Anotações</h2>
+
+            <textarea id="anotacoes"></textarea>
+
+        </section>
+
+        <footer>
+
+            <button id="exportar">Exportar</button>
+
+            <button id="importar">Importar</button>
+
+            <input type="file" id="importFile" hidden>
+
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

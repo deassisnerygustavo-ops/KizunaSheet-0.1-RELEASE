@@ -1,0 +1,404 @@
+/* ==========================================
+   KIZUNA ENGINE - Character Sheet MVP 0.1
+   ========================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+
+    --background:#202124;
+    --panel:#2d2f33;
+    --panel2:#383b40;
+
+    --text:#f5f5f5;
+    --text2:#d2d2d2;
+
+    --border:#4c4f55;
+
+    --hp:#c62828;
+    --hp-dark:#7f0000;
+
+    --ea:#355c7d;
+    --ea-dark:#20384d;
+
+    --shadow:0 8px 20px rgba(0,0,0,.35);
+
+}
+
+body{
+
+    background:var(--background);
+
+    color:var(--text);
+
+    font-family:Segoe UI,Tahoma,sans-serif;
+
+    padding:30px;
+
+}
+
+.container{
+
+    max-width:1400px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+header{
+
+    display:grid;
+
+    grid-template-columns:220px 1fr;
+
+    gap:30px;
+
+    background:var(--panel);
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:var(--shadow);
+
+}
+
+.photo-section{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:10px;
+
+    align-items:center;
+
+}
+
+.photo-section img{
+
+    width:180px;
+
+    height:240px;
+
+    object-fit:cover;
+
+    border-radius:10px;
+
+    border:3px solid var(--border);
+
+    background:#555;
+
+}
+
+.photo-section input{
+
+    width:100%;
+
+}
+
+.character-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.character-info h1{
+
+    font-size:36px;
+
+}
+
+.character-info h2{
+
+    color:var(--text2);
+
+    font-weight:400;
+
+}
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:15px;
+
+}
+
+.grid3{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+label{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:6px;
+
+    font-weight:bold;
+
+}
+
+input, textarea{
+
+    background:var(--panel2);
+
+    color:white;
+
+    border:1px solid var(--border);
+
+    border-radius:8px;
+
+    padding:10px;
+
+    font-size:15px;
+
+}
+
+textarea{
+
+    resize:vertical;
+
+    min-height:140px;
+
+}
+
+section{
+
+    background:var(--panel);
+
+    border-radius:15px;
+
+    padding:25px;
+
+    box-shadow:var(--shadow);
+
+}
+
+section h2{
+
+    margin-bottom:20px;
+
+}
+
+.status{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:25px;
+
+}
+
+.status-card{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.bar{
+
+    width:100%;
+
+    height:28px;
+
+    background:#555;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    border:2px solid rgba(255,255,255,.08);
+
+}
+
+.fill{
+
+    width:100%;
+
+    height:100%;
+
+    transition:.25s;
+
+}
+
+.hp{
+
+    background:linear-gradient(to right,var(--hp-dark),var(--hp));
+
+}
+
+.ea{
+
+    background:linear-gradient(to right,var(--ea-dark),var(--ea));
+
+}
+
+.numbers{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+}
+
+.numbers input{
+
+    width:90px;
+
+    text-align:center;
+
+}
+
+.secondary-status{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+}
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+th{
+
+    background:#444;
+
+    padding:12px;
+
+}
+
+td{
+
+    padding:10px;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+td input{
+
+    width:80px;
+
+    text-align:center;
+
+}
+
+footer{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+button{
+
+    padding:12px 30px;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    transition:.2s;
+
+}
+
+button:hover{
+
+    transform:translateY(-2px);
+
+}
+
+#exportar{
+
+    background:#2E7D32;
+
+    color:white;
+
+}
+
+#importar{
+
+    background:#1565C0;
+
+    color:white;
+
+}
+
+@media(max-width:1000px){
+
+    header{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .status{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .secondary-status{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .grid3{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
